@@ -17,6 +17,7 @@ I work primarily with C#, ASP.NET Core, SQL Server, Dapper, Docker and Git.
 
 | Project | Engineering focus |
 | --- | --- |
+| [Fold & Field](https://github.com/iamalijafari/inventory-reservation-store) | Reserving stock atomically in PostgreSQL from an ASP.NET Core storefront: one of ten concurrent requests succeeded, with zero stock remaining. A separate RabbitMQ recovery test verified that a queued order completed after the broker container was replaced. |
 | [UrlShortener](https://github.com/iamalijafari/UrlShortener) | Recording clicks and outbox events in one PostgreSQL transaction, then processing analytics through RabbitMQ without counting duplicate events twice. |
 | [PlannerApp](https://github.com/iamalijafari/PlannerApp) · [Live demo](https://plannerapp-web.onrender.com/) | Calculating progress from the lowest-level plans to avoid double-counting parent goals in a bilingual ASP.NET Core and Next.js app. |
 | [TwinSight](https://github.com/iamalijafari/TwinSight) | A prototype I built with the BridgeX team at Chargoon’s Pol innovation event to help teams identify dependencies and risks before changing software. |
