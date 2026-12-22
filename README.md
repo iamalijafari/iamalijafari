@@ -4,22 +4,28 @@
 
 I have 5+ years of experience building financial and accounting software at Chargoon. I work on APIs and database operations that accountants rely on, especially when they close the books at year-end.
 
-[LinkedIn](https://www.linkedin.com/in/iamalijafari/) · [Portfolio](https://iamalijafari.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/iamalijafari/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-374151?style=flat-square&logo=github&logoColor=white)](https://iamalijafari.github.io/)
 
 ## Engineering work at Chargoon
 
-- **Account validation** — I reduced response time from about 12 seconds to under one second by changing how the application cached account data.
-- **Year-end closing** — I batched database inserts and parallelised CPU-intensive mapping so customers with large datasets could generate closing and profit-and-loss entries without manual database support.
+- **Account validation** — On one slow eight-segment test case, reusing account hierarchy calculations reduced stored procedure execution time from 27.9 seconds to approximately 345 milliseconds.
+- **Year-end closing** — I batched database inserts in a transaction and parallelised independent CPU-intensive mapping. Closing entries were generated correctly on representative customer data without reproducing the timeout.
 
-I work primarily with C#, ASP.NET Core, SQL Server, Dapper, Docker and Git.
+## Technical toolbox
+
+<img src="https://skillicons.dev/icons?i=cs,dotnet,postgres,docker,git&theme=light" alt="C#, .NET, PostgreSQL, Docker and Git" height="40" />
+
+**Production:** C#, ASP.NET Core, SQL Server, Dapper, Docker, Git  
+**Personal projects:** PostgreSQL, EF Core, RabbitMQ, Redis, OpenTelemetry
 
 ## Selected projects
 
-| Project | Engineering focus |
-| --- | --- |
-| [Fold & Field](https://github.com/iamalijafari/inventory-reservation-store) | Reserving stock atomically in PostgreSQL from an ASP.NET Core storefront: one of ten concurrent requests succeeded, with zero stock remaining. A separate RabbitMQ recovery test verified that a queued order completed after the broker container was replaced. |
-| [UrlShortener](https://github.com/iamalijafari/UrlShortener) | Recording clicks and outbox events in one PostgreSQL transaction, then processing analytics through RabbitMQ without counting duplicate events twice. |
-| [PlannerApp](https://github.com/iamalijafari/PlannerApp) · [Live demo](https://plannerapp-web.onrender.com/) | Calculating progress from the lowest-level plans to avoid double-counting parent goals in a bilingual ASP.NET Core and Next.js app. |
-| [TwinSight](https://github.com/iamalijafari/TwinSight) · [Live demo](https://twinsight.pages.dev/) | A prototype I built with the BridgeX team at Chargoon’s Pol innovation event to help teams identify dependencies and risks before changing software. |
+| Project | Engineering focus | Stack |
+| --- | --- | --- |
+| [**Fold & Field**](https://github.com/iamalijafari/inventory-reservation-store) | Atomic stock reservation: one of ten concurrent requests succeeded, with zero stock remaining. A separate recovery test verified that a queued order completed after the RabbitMQ container was replaced. | ASP.NET Core · PostgreSQL · RabbitMQ |
+| [**UrlShortener**](https://github.com/iamalijafari/UrlShortener) | Transactional outbox and idempotent analytics processing to prevent double-counting clicks. | ASP.NET Core · PostgreSQL · Redis · RabbitMQ |
+| [**PlannerApp**](https://github.com/iamalijafari/PlannerApp) · [Live demo](https://plannerapp-web.onrender.com/) | Bilingual weekly planner connecting daily actions to long-term goals. Responsive redesign, hierarchical planning, and leaf-level progress reporting without double-counting. | ASP.NET Core · Next.js · TypeScript · PostgreSQL |
+| [**TwinSight**](https://github.com/iamalijafari/TwinSight) · [Live demo](https://twinsight.pages.dev/) | Team-built prototype for exploring the impact of software changes. I coordinated BridgeX and contributed to documentation and presentation at Chargoon’s Pol innovation event. | JavaScript · HTML · CSS |
 
 I’m currently exploring how event-driven .NET services handle retries, out-of-order messages and observability.
